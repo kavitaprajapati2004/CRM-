@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <body>
+
+    <h1>ClientConnect CRM Dashboard</h1>
+
+    <!-- Dashboard -->
+    <div class="dashboard">
+        <div class="card">
+            <h3>Total Customers</h3>
+            <p id="totalCount">0</p>
+        </div>
+        <div class="card">
+            <h3>Converted</h3>
+            <p id="convertedCount">0</p>
+        </div>
+        <div class="card">
+            <h3>Follow-Up Pending</h3>
+            <p id="pendingCount">0</p>
+        </div>
+    </div>
+
+    <!-- Form -->
+    <form id="customerForm">
+        <input type="text" id="name" placeholder="Name" required>
+        <input type="email" id="email" placeholder="Email" required>
+        <input type="text" id="phone" placeholder="Phone" required>
+
+        <select id="status" required>
+            <option value="">Select Status</option>
+            <option value="Interested">Interested</option>
+            <option value="Follow Up">Follow Up</option>
+            <option value="Converted">Converted</option>
+            <option value="Not Interested">Not Interested</option>
+        </select>
+
+        <input type="date" id="followUp" required>
+        <button type="submit">Add Customer</button>
+    </form>
+
+    <!-- Search & Filter -->
+    <div class="controls">
+        <input type="text" id="search" placeholder="Search by name">
+        <select id="filter">
+            <option value="All">All</option>
+            <option value="Interested">Interested</option>
+            <option value="Follow Up">Follow Up</option>
+            <option value="Converted">Converted</option>
+            <option value="Not Interested">Not Interested</option>
+        </select>
+    </div>
+
+    <!-- Table -->
+    <table>
+        <thead>
+            <tr>
+                <th>Name</th>
+                <th>Email</th>
+                <th>Phone</th>
+                <th>Status</th>
+                <th>Follow Up</th>
+                <th>Actions</th>
+            </tr>
+        </thead>
+        <tbody id="tableBody"></tbody>
+    </table>
+
+    <script src="script.js"></script>
+</body>
+</body>
+</html>
